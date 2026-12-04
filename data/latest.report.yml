@@ -2,38 +2,38 @@ about:
   description: "Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please see https://wiki.postgresql.org/wiki/Submitting_a_Patch"
   license: NOASSERTION
   homepage: https://www.postgresql.org/
-  head: cf01652
+  head: 64ec87d
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-03T00:31:30Z
+  collectedAt: 2026-12-04T03:31:56Z
 timeline:
   created: 2010-09-21
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-04
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 23048
+  star: 23065
   watcher: 594
-  fork: 6093
+  fork: 6096
   release: 0
   contributor: 137
   pullRequest: 0
   issue: 0
 language:
-  C: 51891970
-  PLpgSQL: 4783958
-  Perl: 3404932
+  C: 51893974
+  PLpgSQL: 4786450
+  Perl: 3407932
   Yacc: 720755
   Python: 462790
-  Meson: 417349
-  Makefile: 389678
+  Meson: 417383
+  Makefile: 389701
   Lex: 240920
   M4: 200162
   Ruby: 173655
-  C++: 113377
+  C++: 114172
   PLSQL: 78255
   Shell: 77839
   Roff: 17991
@@ -43,94 +43,94 @@ language:
   PowerShell: 3497
   Dockerfile: 3427
   sed: 581
-totalBytes: 62996021
+totalBytes: 63004369
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 339
+    commit: 354
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 615
+    commit: 630
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 865
+    commit: 880
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 1643
+    commit: 1658
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 3218
+    commit: 3233
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 6155
+    commit: 6170
 total:
   release: 0
   mergedPR: 0
   openPR: 0
   closedIssue: 0
   openIssue: 0
-  commit: 66202
+  commit: 66220
 ---
 path: /home/runner/.x-repo/github.com/postgres/postgres
-collectedAt: 2026-12-03T00:33:45Z
+collectedAt: 2026-12-04T03:34:31Z
 loc:
   C:
-    code: 1008703
-    comments: 412555
-    blanks: 193403
+    code: 1008719
+    comments: 412558
+    blanks: 193422
     files: 1618
   Sql:
-    code: 142982
-    comments: 27470
-    blanks: 33243
+    code: 143047
+    comments: 27476
+    blanks: 33254
     files: 861
   CHeader:
-    code: 120234
-    comments: 68022
-    blanks: 18966
+    code: 120236
+    comments: 68021
+    blanks: 18961
     files: 1015
   Perl:
-    code: 76551
-    comments: 18092
-    blanks: 15682
-    files: 419
+    code: 76604
+    comments: 18104
+    blanks: 15695
+    files: 420
   Happy:
     code: 24842
     comments: 0
     blanks: 2964
     files: 11
   Meson:
-    code: 12994
+    code: 12995
     comments: 1356
     blanks: 2277
     files: 308
@@ -140,7 +140,7 @@ loc:
     blanks: 1742
     files: 192
   Makefile:
-    code: 8551
+    code: 8552
     comments: 2363
     blanks: 2324
     files: 340
@@ -235,10 +235,10 @@ loc:
     blanks: 146
     files: 42
 total:
-  code: 1416115
-  comments: 563912
-  blanks: 272931
-  files: 4924
+  code: 1416253
+  comments: 563932
+  blanks: 272969
+  files: 4925
 ---
 date: "2026-11-23"
 repo:
