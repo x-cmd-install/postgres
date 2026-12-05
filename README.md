@@ -14,14 +14,14 @@ x install postgres
 
 ## Code insight
 
-Total: **1,416,238** lines of code across **3925** files in the top 5 languages.
+Total: **1,416,273** lines of code across **3925** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 1,008,719 | 412,558 | 193,422 | 1618 |
+| C | 1,008,743 | 412,569 | 193,421 | 1618 |
 | Sql | 143,047 | 27,476 | 33,254 | 861 |
-| CHeader | 120,236 | 68,021 | 18,961 | 1015 |
-| Perl | 76,604 | 18,104 | 15,695 | 420 |
+| CHeader | 120,238 | 68,022 | 18,961 | 1015 |
+| Perl | 76,613 | 18,105 | 15,695 | 420 |
 | Happy | 24,842 | 0 | 2,964 | 11 |
 
 ## OpenSSF Scorecard
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,065 · **Forks**: 6,096 · **Open issues**: 0 · **Contributors**: 137
+- **Stars**: 23,085 · **Forks**: 6,094 · **Open issues**: 0 · **Contributors**: 137
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 66220
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 66227
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 354 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 630 |
-| 90d | 2026-09-05 | 0 | 0 | 0 | 0 | 0 | 880 |
-| last180d | 2026-06-07 | 0 | 0 | 0 | 0 | 0 | 1658 |
-| 360d | 2025-12-09 | 0 | 0 | 0 | 0 | 0 | 3233 |
-| last720d | 2024-12-14 | 0 | 0 | 0 | 0 | 0 | 6170 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 361 |
+| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 637 |
+| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 887 |
+| last180d | 2026-06-08 | 0 | 0 | 0 | 0 | 0 | 1665 |
+| 360d | 2025-12-10 | 0 | 0 | 0 | 0 | 0 | 3240 |
+| last720d | 2024-12-15 | 0 | 0 | 0 | 0 | 0 | 6172 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for postgres lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:34:42Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:38:32Z._
