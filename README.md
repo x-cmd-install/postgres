@@ -14,14 +14,14 @@ x install postgres
 
 ## Code insight
 
-Total: **1,416,273** lines of code across **3925** files in the top 5 languages.
+Total: **1,416,395** lines of code across **3925** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 1,008,743 | 412,569 | 193,421 | 1618 |
-| Sql | 143,047 | 27,476 | 33,254 | 861 |
-| CHeader | 120,238 | 68,022 | 18,961 | 1015 |
-| Perl | 76,613 | 18,105 | 15,695 | 420 |
+| C | 1,008,801 | 412,593 | 193,425 | 1618 |
+| Sql | 143,060 | 27,478 | 33,256 | 861 |
+| CHeader | 120,238 | 68,023 | 18,961 | 1015 |
+| Perl | 76,624 | 18,122 | 15,697 | 420 |
 | Happy | 24,842 | 0 | 2,964 | 11 |
 
 ## OpenSSF Scorecard
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,085 · **Forks**: 6,094 · **Open issues**: 0 · **Contributors**: 137
+- **Stars**: 23,099 · **Forks**: 6,095 · **Open issues**: 0 · **Contributors**: 137
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 66227
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 66231
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 361 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 637 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 887 |
-| last180d | 2026-06-08 | 0 | 0 | 0 | 0 | 0 | 1665 |
-| 360d | 2025-12-10 | 0 | 0 | 0 | 0 | 0 | 3240 |
-| last720d | 2024-12-15 | 0 | 0 | 0 | 0 | 0 | 6172 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 204 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 588 |
+| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 827 |
+| last180d | 2026-06-09 | 0 | 0 | 0 | 0 | 0 | 1635 |
+| 360d | 2025-12-11 | 0 | 0 | 0 | 0 | 0 | 3160 |
+| last720d | 2024-12-16 | 0 | 0 | 0 | 0 | 0 | 6173 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for postgres lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:38:32Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:26:59Z._
