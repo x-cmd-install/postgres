@@ -14,11 +14,11 @@ x install postgres
 
 ## Code insight
 
-Total: **1,409,797** lines of code across **3943** files in the top 5 languages.
+Total: **1,409,798** lines of code across **3943** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 1,000,018 | 413,520 | 193,177 | 1625 |
+| C | 1,000,019 | 413,524 | 193,178 | 1625 |
 | Sql | 143,691 | 27,625 | 33,364 | 861 |
 | CHeader | 120,643 | 68,422 | 19,135 | 1022 |
 | Perl | 77,521 | 18,287 | 15,840 | 424 |
@@ -32,22 +32,22 @@ Total: **1,409,797** lines of code across **3943** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 23,366 · **Forks**: 6,127 · **Open issues**: 0 · **Contributors**: 139
+- **Stars**: 23,389 · **Forks**: 6,127 · **Open issues**: 0 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 66397
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 66398
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 171 |
-| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 0 | 556 |
-| 90d | 2026-09-28 | 0 | 0 | 0 | 0 | 0 | 835 |
-| last180d | 2026-06-30 | 0 | 0 | 0 | 0 | 0 | 1620 |
-| 360d | 2026-01-01 | 0 | 0 | 0 | 0 | 0 | 3192 |
-| last720d | 2025-01-06 | 0 | 0 | 0 | 0 | 0 | 6231 |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 172 |
+| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 557 |
+| 90d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 836 |
+| last180d | 2026-07-01 | 0 | 0 | 0 | 0 | 0 | 1621 |
+| 360d | 2026-01-02 | 0 | 0 | 0 | 0 | 0 | 3193 |
+| last720d | 2025-01-07 | 0 | 0 | 0 | 0 | 0 | 6225 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for postgres lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:42:59Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:33:28Z._
