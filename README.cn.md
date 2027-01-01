@@ -24,6 +24,16 @@ x install postgres
 | Perl | 77,528 | 18,288 | 15,841 | 424 |
 | Happy | 24,850 | 0 | 2,964 | 11 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **6.1 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/postgres/postgres>
@@ -32,7 +42,7 @@ x install postgres
 
 ## 流行度
 
-- **Star**: 23,410 · **Fork**: 6,124 · **开放 issue**: 0 · **贡献者**: 139
+- **Star**: 23,418 · **Fork**: 6,126 · **开放 issue**: 0 · **贡献者**: 139
 
 ## 累计统计
 
@@ -42,12 +52,12 @@ x install postgres
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 179 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 564 |
-| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 843 |
-| last180d | 2026-07-04 | 0 | 0 | 0 | 0 | 0 | 1628 |
-| 360d | 2026-01-05 | 0 | 0 | 0 | 0 | 0 | 3200 |
-| last720d | 2025-01-10 | 0 | 0 | 0 | 0 | 0 | 6205 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 179 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 564 |
+| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 843 |
+| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 1628 |
+| 360d | 2026-01-06 | 0 | 0 | 0 | 0 | 0 | 3200 |
+| last720d | 2025-01-11 | 0 | 0 | 0 | 0 | 0 | 6191 |
 
 ## 改进这些数据
 
@@ -58,4 +68,4 @@ postgres 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:36:08Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:47:20Z._
