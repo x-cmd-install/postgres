@@ -24,16 +24,6 @@ Total: **1,409,825** lines of code across **3943** files in the top 5 languages.
 | Perl | 77,528 | 18,288 | 15,841 | 424 |
 | Happy | 24,850 | 0 | 2,964 | 11 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.1 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/postgres/postgres>
@@ -42,7 +32,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,418 · **Forks**: 6,126 · **Open issues**: 0 · **Contributors**: 139
+- **Stars**: 23,425 · **Forks**: 6,129 · **Open issues**: 0 · **Contributors**: 139
 
 ## Totals (cumulative)
 
@@ -52,12 +42,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 179 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 564 |
-| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 843 |
-| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 1628 |
-| 360d | 2026-01-06 | 0 | 0 | 0 | 0 | 0 | 3200 |
-| last720d | 2025-01-11 | 0 | 0 | 0 | 0 | 0 | 6191 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 179 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 564 |
+| 90d | 2026-10-04 | 0 | 0 | 0 | 0 | 0 | 843 |
+| last180d | 2026-07-06 | 0 | 0 | 0 | 0 | 0 | 1628 |
+| 360d | 2026-01-07 | 0 | 0 | 0 | 0 | 0 | 3200 |
+| last720d | 2025-01-12 | 0 | 0 | 0 | 0 | 0 | 6185 |
 
 ## Improve this data
 
@@ -68,4 +58,4 @@ Install metadata for postgres lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:47:18Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:40:56Z._
